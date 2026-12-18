@@ -200,7 +200,7 @@ main() {
     show "$devtools_venv"/bin/pip install -e "$SNTY_DEVTOOLS_SOURCE"
   else
     show "$devtools_venv"/bin/pip install \
-      --index-url https://pypi.devinfra.sentry.io/simple \
+      --index-url https://sfw.security.sentry.io/pypi/simple \
       sentry-devtools
   fi
 
